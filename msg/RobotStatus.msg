@@ -34,7 +34,7 @@ float32 battery_level
 # Operation Hours After Charging (real number)
 string operation_hours_after_charging
 
-# Load Status (string)
+# Load Status (real number)
 float32 load_status
 
 # Crop Type (string)

@@ -13,5 +13,6 @@ int32 target_node_id        # Identifier of the target node for task execution
 string job_schedule         # Scheduling information (time/date) for the task
 string description          # Brief description of the task
 string crop_type            # Type of crop associated with the task (if applicable)
+float32 crop_load           # Current load in the basket for the crop
 
 SubTask[] sub_tasks         # List of sub-tasks that make up this task
