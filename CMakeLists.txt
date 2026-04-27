@@ -19,6 +19,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/ManipulatorTask.action"
   "msg/BasicStatus.msg"
   "msg/BatteryStatus.msg"
+  "msg/ImageDetection.msg"
+  "msg/ImageDetectionPose.msg"
   "msg/Job.msg"
   "msg/NodeStatus.msg"
   "msg/NodeDetails.msg"
