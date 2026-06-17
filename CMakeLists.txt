@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.20)
 project(status_interfaces)
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
@@ -17,6 +17,7 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "action/Harvest.action"
   "action/ManipulatorTask.action"
+  "action/OperateUnloader.action"
   "msg/BasicStatus.msg"
   "msg/BatteryStatus.msg"
   "msg/ImageDetection.msg"
