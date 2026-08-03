@@ -20,6 +20,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/OperateUnloader.action"
   "msg/BasicStatus.msg"
   "msg/BatteryStatus.msg"
+  "msg/DriveFeedback.msg"
   "msg/ImageDetection.msg"
   "msg/ImageDetectionPose.msg"
   "msg/Job.msg"
