@@ -1,9 +1,12 @@
 # Goal
 string arm_task
 geometry_msgs/PoseStamped  target_eef_pose
+string extra_data
 ---
 # Result
 bool success
+int32 harvested_count
+int32 total_targets
 ---
 # Feedback
 # Define Constants
